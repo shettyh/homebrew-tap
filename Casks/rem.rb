@@ -1,9 +1,9 @@
 cask "rem" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.1.0"
-  sha256 arm:   "d1e66f30319476b2369d62274c27ffede06ca14b0dfeb6235d2a7aa5c448d4aa",
-         intel: "31c29652542bfad03c3b0f01d36041536afc7de53fb0e421b9e7defb5b7bfd05"
+  version "1.1.1"
+  sha256 arm:   "165995c019671a9de01d1d495574a939573e34b1211fe61a1b021530e5042db2",
+         intel: "f58707fc0a25e8e315a565d953467fe22baabb358bc0c2b7206e87bf94345c01"
 
   url "https://github.com/shettyh/rem/releases/download/v#{version}/rem_#{version}_#{arch}.dmg",
       verified: "github.com/shettyh/rem/"
