@@ -1,9 +1,9 @@
 cask "rem" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.3.2"
-  sha256 arm:   "93c51029310626a15a861085500e8b55bab7494c60af269aff624d200b32e108",
-         intel: "276a9d5afedbb8dd9e09c318cc70a3dcb24858b36cc84a3b25145ed87da53c51"
+  version "1.4.0"
+  sha256 arm:   "b917174b14a3b746a8f1da076497b8c480b22253f68930cd1b1a0fe755cd5cc0",
+         intel: "1299e0aa2c7041eb7aa8d5933162bbfd687eb4b9c2fb432bf52ac94a4fba59e1"
 
   url "https://github.com/shettyh/rem/releases/download/v#{version}/rem_#{version}_#{arch}.dmg",
       verified: "github.com/shettyh/rem/"
@@ -21,6 +21,11 @@ cask "rem" do
 
   app "rem.app"
   binary "#{appdir}/rem.app/Contents/MacOS/rem"
+
+  caveats <<~EOS
+    To install bundled AI agent skills for detected local agents, run:
+      rem skill install
+  EOS
 
   zap trash: [
     "~/Library/Application Support/com.shettyh.rem",
